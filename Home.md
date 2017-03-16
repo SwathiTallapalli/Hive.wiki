@@ -23,10 +23,10 @@ timestamp,message,tweet_id
 
 1.**Copy users, tweets files to hdfs**
 
-hdfs dfs -copyfromLocal /users.csv /users/users.csv
-hdfs dfs -copyfromLocal /tweets.csv /tweets/tweets.csv
+    hdfs dfs -copyfromLocal /users.csv /users/users.csv
+    hdfs dfs -copyfromLocal /tweets.csv /tweets/tweets.csv
 
-**2.Create external hive tables **
+**2.Create external hive tables**
     create external table users(tweet_id String, user_name String, state String)
     row format delimited
     fields terminated by ','
