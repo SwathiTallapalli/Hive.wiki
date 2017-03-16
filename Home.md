@@ -1,4 +1,4 @@
-# Hive query to find the number of users tweeted by state?**
+# Hive query to find the number of users tweeted by state?
 
 **Users:
 tweet_id,user_name,state
@@ -9,7 +9,7 @@ savava143,Lauren Henderson,MA
 juliannpham,Noah Walker,PR
 Ful_of_Ambition,Levi Watson,OR
 
-**Tweets:
+**Tweets:**
 timestamp,message,tweet_id
 396124436476092416,"Think about the life you livin but don't think so hard it hurts Life is truly a gift, but at the samit is a curse",Obey_Jony09
 396124436740317184,"“@BleacherReport: Halloween has given us this amazing Derrick Rose photo (via @amandakaschube, @ScottStrazzante) http://t.co/tM0wEugZR1” yes",Colten_stamkos
