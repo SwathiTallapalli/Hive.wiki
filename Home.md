@@ -27,6 +27,7 @@ timestamp,message,tweet_id
     hdfs dfs -copyfromLocal /tweets.csv /tweets/tweets.csv
 
 **2.Create external hive tables**
+
     create external table users(tweet_id String, user_name String, state String)
     row format delimited
     fields terminated by ','
@@ -34,6 +35,7 @@ timestamp,message,tweet_id
     location 'users/';
 
 **add serde jar to escape ',' in tweet column**
+
     add jar csv-serde-1.1.2-0.11.0-all.jar
 
     create external table tweets(timestamp String, message String, tweet_id String)
@@ -45,6 +47,7 @@ timestamp,message,tweet_id
     location '/tweets';
 
 **3.Query to find the number of users tweeted by state.**
+
     select u.state, count(u.user_name) from users u join tweets t on u.tweet_id = t.tweet_id group by u.state;
 
 
