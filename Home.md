@@ -1,6 +1,6 @@
 # Hive query to find the number of users tweeted by state?
 
-**Users:
+**Users:**
 
 tweet_id,user_name,state
 Obey_Jony09,Riley Bell,MA
@@ -20,11 +20,12 @@ timestamp,message,tweet_id
 396124436958412800,"I really need to double check who I'm sending my snapchats to before sending it 😩😭",juliannpham
 
 1.**Copy users, tweets files to hdfs**
+
 hdfs dfs -copyfromLocal /users.csv /users/users.csv
 hdfs dfs -copyfromLocal /tweets.csv /tweets/tweets.csv
 
 **2.Create external hive tables **
-* create external table users(tweet_id String, user_name String, state String)
+create external table users(tweet_id String, user_name String, state String)
 row format delimited
 fields terminated by ','
 stored as textfile 
