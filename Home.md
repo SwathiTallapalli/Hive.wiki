@@ -38,7 +38,7 @@ timestamp,message,tweet_id
 
     add jar csv-serde-1.1.2-0.11.0-all.jar
 
-    create external table tweets(timestamp String, message String, tweet_id String)
+    create external table tweets(timestamp1 String, message String, tweet_id String)
     row format serde 'com.bizo.hive.serde.csv.CSVSerde'
     with serdeproperties(
     "separatorChar" = "\,",
